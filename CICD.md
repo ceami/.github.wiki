@@ -67,7 +67,7 @@
         ssh -T git@github.com
         git remote set-url origin [url]
       ```
-        __*url 부분에__ 
+        __url 부분에__ 
         ![alt text](https://github.com/Yshgodd/study/blob/main/image-3.png) 복사
       
 ---
