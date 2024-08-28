@@ -10,13 +10,13 @@
   3. [https://github.com/ceami/infant/blob/main/.github/workflowsbuild-container.yml#L4] 복사\
       - __꼭 이부분( yml파일에 script 부분 )에 올릴때 자동화 하고 싶은 코드 작성__\
         __*~~잘못 적으면 ㅈ댐~~*__
-        ![alt text](image-2.png)
+        ![alt text](https://github.com/Yshgodd/study/blob/main/image-2.png)
 
       - [원하는 action 템플릿 가져다 쓰기](https://github.com/marketplace/actions/ssh-remote-commands) <- 이건 ssh 템플릿
   4. 레포지토리 Settings 에서 Secrets and variables/ Actions 클릭
   5. 3.단계에서 복사한 코드속 secret key들을 new reposi~ secret 으로 생성
       - 주요 key 들 설명( input_name은 대문자로 작성 ) 
-      ![alt text](image.png)
+      ![alt text](https://github.com/Yshgodd/study/blob/main/image.png)
   ---
   ### 서버( a6000 )에서 할 것
   6. ssh key 생성 되어있나 확인\
@@ -35,7 +35,7 @@
       아래와 같이 뜬다면 [ __/home/cemi/.ssh/id_ed25519_본인이름__ ] 과 같이 입력\
       __절대 overight 하지 말것__ \
       \
-      ![alt text](image-1.png)
+      ![alt text](https://github.com/Yshgodd/study/blob/main/image-1.png)
       \
       패스워드를 설정할 건지 물어볼 때 _**추가 패스워드**_ 없이 사용하려면 __엔터를 두 번 입력__
       
@@ -68,7 +68,7 @@
         git remote set-url origin [url]
       ```
         __*url 부분에__ 
-        ![alt text](image-3.png) 복사
+        ![alt text](https://github.com/Yshgodd/study/blob/main/image-3.png) 복사
       
 ---
   ### 만약 오류가 뜬다면!!
